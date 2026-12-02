@@ -10,7 +10,7 @@ import "@openzeppelin/contracts/access/Ownable.sol";
  * Features a 5% transfer tax for the Reward Pool and Zakat Distribution.
  */
 contract CHXToken is ERC20, Ownable {
-    uint256 public constant TOTAL_SUPPLY = 144000 * 10**18;
+    uint256 public constant TOTAL_SUPPLY = 144000000 * 10**18;
     uint256 public constant TRANSFER_TAX = 5; // 5% tax on transfers
     
     address public rewardPool;
